@@ -30,6 +30,30 @@ object Harshvardhan {
 
 <br>
 
+## Open Source
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/telemetry-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/telemetry-light.svg" />
+    <img src="./assets/telemetry-dark.svg" alt="Open Source Telemetry" width="100%" />
+  </picture>
+</p>
+
+### Recent Contributions
+
+<!-- contributions:start -->
+- [**datafaker-net/datafaker#1940**](https://github.com/datafaker-net/datafaker/pull/1940) &nbsp;`merged`&nbsp; — Escape the closing quote in SQL identifiers, table and schema names
+- [**appsmithorg/appsmith#42472**](https://github.com/appsmithorg/appsmith/pull/42472) &nbsp;`merged`&nbsp; — fix: add http scheme to REST API URLs whose host starts with "http"
+- [**JSQLParser/JSqlParser#2924**](https://github.com/JSQLParser/JSqlParser/pull/2924) &nbsp;`merged`&nbsp; — feat: parse SQLite INSERT OR \<algorithm\> with the INSERT clauses
+- [**testng-team/testng#3594**](https://github.com/testng-team/testng/pull/3594) &nbsp;`merged`&nbsp; — fix(cli): print to stderr when the command line ignores a value
+- [**zerodha/dungbeetle#75**](https://github.com/zerodha/dungbeetle/pull/75) &nbsp;`merged`&nbsp; — Allow empty job\_id on job creation and return after cancel error
+<!-- contributions:end -->
+
+[All merged pull requests →](https://github.com/search?q=author%3AItsDeadlyProgrammer+-user%3AItsDeadlyProgrammer+is%3Apr+is%3Amerged&type=pullrequests)
+
+<br />
+
 ## Featured Work
 
 <table>
@@ -90,100 +114,6 @@ object Harshvardhan {
 </table>
 
 <p align="center"><sub>Source code for these projects is private. Recruiters and reviewers can <a href="mailto:hvsr29march2004@gmail.com">email me</a> for access.</sub></p>
-
-<br>
-
-## Open Source Telemetry
-
-<p align="center">
-  <a href="https://github.com/search?q=author%3AItsDeadlyProgrammer+-user%3AItsDeadlyProgrammer+is%3Apr+is:merged&type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=author%3AItsDeadlyProgrammer%20-user%3AItsDeadlyProgrammer%20is%3Apr%20is%3Apublic%20is%3Amerged&label=merged%20PRs&color=8957e5&style=for-the-badge&logo=github" alt="merged PRs" /></a>
-  <a href="https://github.com/search?q=author%3AItsDeadlyProgrammer+-user%3AItsDeadlyProgrammer+is%3Apr+is:open&type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=author%3AItsDeadlyProgrammer%20-user%3AItsDeadlyProgrammer%20is%3Apr%20is%3Apublic%20is%3Aopen&label=in%20review&color=238636&style=for-the-badge&logo=github" alt="in review" /></a>
-</p>
-
-<table>
-  <tr>
-    <th align="left">Project</th>
-    <th>Merged</th>
-    <th align="left">What changed</th>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/appsmithorg/appsmith/pulls?q=is%3Apr+author%3AItsDeadlyProgrammer"><b>Appsmith</b></a><br><sub>★ 41k</sub></td>
-    <td align="center"><b>1</b></td>
-    <td>REST API URLs whose host starts with <code>http</code> now get a scheme<br><sub><a href="https://github.com/appsmithorg/appsmith/pull/42472">#42472</a></sub></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/zxing/zxing/pulls?q=is%3Apr+author%3AItsDeadlyProgrammer"><b>ZXing</b></a><br><sub>★ 34k</sub></td>
-    <td align="center"><b>1</b></td>
-    <td>QR detection keeps searching when the first three finder patterns are not a right triangle<br><sub><a href="https://github.com/zxing/zxing/pull/2155">#2155</a></sub></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/AntennaPod/AntennaPod/pulls?q=is%3Apr+author%3AItsDeadlyProgrammer"><b>AntennaPod</b></a><br><sub>★ 8.4k</sub></td>
-    <td align="center"><b>1</b></td>
-    <td>IPv6 addresses accepted as proxy host<br><sub><a href="https://github.com/AntennaPod/AntennaPod/pull/8835">#8835</a></sub></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/JSQLParser/JSqlParser/pulls?q=is%3Apr+author%3AItsDeadlyProgrammer"><b>JSqlParser</b></a><br><sub>★ 6.0k</sub></td>
-    <td align="center"><b>2</b></td>
-    <td>SQLite <code>INSERT OR ...</code> conflict clauses<br><sub><a href="https://github.com/JSQLParser/JSqlParser/pull/2853">#2853</a> <a href="https://github.com/JSQLParser/JSqlParser/pull/2924">#2924</a></sub></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/mockk/mockk/pulls?q=is%3Apr+author%3AItsDeadlyProgrammer"><b>MockK</b></a><br><sub>★ 5.8k</sub></td>
-    <td align="center"><b>1</b></td>
-    <td>Stubs removed by <code>clearAllStubsFromMemory</code> are now disposed<br><sub><a href="https://github.com/mockk/mockk/pull/1567">#1567</a></sub></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/kotest/kotest/pulls?q=is%3Apr+author%3AItsDeadlyProgrammer"><b>Kotest</b></a><br><sub>★ 4.8k</sub></td>
-    <td align="center"><b>2</b></td>
-    <td>Original error kept as cause; spec failures reported to pitest<br><sub><a href="https://github.com/kotest/kotest/pull/6251">#6251</a> <a href="https://github.com/kotest/kotest/pull/6255">#6255</a></sub></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/http4k/http4k/pulls?q=is%3Apr+author%3AItsDeadlyProgrammer"><b>http4k</b></a><br><sub>★ 2.8k</sub></td>
-    <td align="center"><b>2</b></td>
-    <td>Message body line breaks preserved; stricter fake DynamoDB<br><sub><a href="https://github.com/http4k/http4k/pull/1635">#1635</a> <a href="https://github.com/http4k/http4k/pull/1636">#1636</a></sub></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/pf4j/pf4j/pulls?q=is%3Apr+author%3AItsDeadlyProgrammer"><b>PF4J</b></a><br><sub>★ 2.8k</sub></td>
-    <td align="center"><b>1</b></td>
-    <td>Plugins read from inherited <code>@Extension</code> annotations<br><sub><a href="https://github.com/pf4j/pf4j/pull/708">#708</a></sub></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/FasterXML/jackson-core/pulls?q=is%3Apr+author%3AItsDeadlyProgrammer"><b>jackson-core</b></a><br><sub>★ 2.4k</sub></td>
-    <td align="center"><b>2</b></td>
-    <td>UTF-8 decoding in the async parser; control characters rejected between tokens<br><sub><a href="https://github.com/FasterXML/jackson-core/pull/1759">#1759</a> <a href="https://github.com/FasterXML/jackson-core/pull/1796">#1796</a></sub></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/testng-team/testng/pulls?q=is%3Apr+author%3AItsDeadlyProgrammer"><b>TestNG</b></a><br><sub>★ 2.1k</sub></td>
-    <td align="center"><b>5</b></td>
-    <td>Factory parameters on pooled invocations; clearer CLI errors<br><sub><a href="https://github.com/testng-team/testng/pull/3581">#3581</a> <a href="https://github.com/testng-team/testng/pull/3583">#3583</a> <a href="https://github.com/testng-team/testng/pull/3592">#3592</a> <a href="https://github.com/testng-team/testng/pull/3593">#3593</a> <a href="https://github.com/testng-team/testng/pull/3594">#3594</a></sub></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/datafaker-net/datafaker/pulls?q=is%3Apr+author%3AItsDeadlyProgrammer"><b>Datafaker</b></a><br><sub>★ 1.8k</sub></td>
-    <td align="center"><b>3</b></td>
-    <td>SQL escaping for values and identifiers across dialects<br><sub><a href="https://github.com/datafaker-net/datafaker/pull/1936">#1936</a> <a href="https://github.com/datafaker-net/datafaker/pull/1939">#1939</a> <a href="https://github.com/datafaker-net/datafaker/pull/1940">#1940</a></sub></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/jline/jline3/pulls?q=is%3Apr+author%3AItsDeadlyProgrammer"><b>JLine</b></a><br><sub>★ 1.8k</sub></td>
-    <td align="center"><b>1</b></td>
-    <td>Option to disable the shutdown hook<br><sub><a href="https://github.com/jline/jline3/pull/2325">#2325</a></sub></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/zerodha/dungbeetle/pulls?q=is%3Apr+author%3AItsDeadlyProgrammer"><b>DungBeetle</b></a><br><sub>★ 1.3k</sub></td>
-    <td align="center"><b>1</b></td>
-    <td>Job creation with an empty <code>job_id</code><br><sub><a href="https://github.com/zerodha/dungbeetle/pull/75">#75</a></sub></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/ArcadeData/arcadedb/pulls?q=is%3Apr+author%3AItsDeadlyProgrammer"><b>ArcadeDB</b></a><br><sub>★ 1.3k</sub></td>
-    <td align="center"><b>3</b></td>
-    <td>Schema, graph engine and openCypher fixes<br><sub><a href="https://github.com/ArcadeData/arcadedb/pull/10167">#10167</a> <a href="https://github.com/ArcadeData/arcadedb/pull/10168">#10168</a> <a href="https://github.com/ArcadeData/arcadedb/pull/10348">#10348</a></sub></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/networknt/json-schema-validator/pulls?q=is%3Apr+author%3AItsDeadlyProgrammer"><b>json-schema-validator</b></a><br><sub>★ 1.1k</sub></td>
-    <td align="center"><b>7</b></td>
-    <td><code>contains</code> draft rules and faster <code>uniqueItems</code>, with 2.x backports<br><sub><a href="https://github.com/networknt/json-schema-validator/pull/1295">#1295</a> <a href="https://github.com/networknt/json-schema-validator/pull/1303">#1303</a> <a href="https://github.com/networknt/json-schema-validator/pull/1305">#1305</a> <a href="https://github.com/networknt/json-schema-validator/pull/1301">#1301</a></sub></td>
-  </tr>
-</table>
-
-<p align="center"><sub><b>In review:</b> <a href="https://github.com/spring-projects/spring-ai/pull/7114">Spring AI</a> &nbsp;·&nbsp; <a href="https://github.com/JetBrains/Exposed/pull/2958">Exposed</a> &nbsp;·&nbsp; <a href="https://github.com/SigNoz/signoz/pull/13247">SigNoz</a> &nbsp;·&nbsp; <a href="https://github.com/cp-algorithms/cp-algorithms/pull/1719">cp-algorithms</a> &nbsp;·&nbsp; <a href="https://github.com/devtron-labs/devtron/pull/7069">Devtron</a> &nbsp;·&nbsp; <a href="https://github.com/atcoder/ac-library/pull/196">AtCoder Library</a></sub></p>
 
 <br>
 
