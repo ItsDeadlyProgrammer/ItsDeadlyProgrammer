@@ -7,6 +7,10 @@
 </p>
 
 <p align="center">
+  <a href="mailto:hvsr29march2004@gmail.com"><img src="https://img.shields.io/badge/Open_to_work-Internships_%C2%B7_Full--time_roles_%C2%B7_Opportunities-2ea44f?style=for-the-badge" alt="Open to work: internships, full-time roles and opportunities"></a>
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/harshvardhan-singh-49969b242/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:hvsr29march2004@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://www.codechef.com/users/hvsr29march200"><img src="https://img.shields.io/badge/CodeChef-4★%201805-5B4638?style=flat-square&logo=codechef&logoColor=white" alt="CodeChef 4 star"></a>
@@ -23,7 +27,7 @@ object Harshvardhan {
     val building   = listOf("LLM-powered developer tools", "Online judges", "Kotlin Multiplatform apps")
     val principle  = "The LLM proposes. The sandbox proves."
     val strengths  = setOf("Kotlin", "C++", "Android", "Data Structures & Algorithms")
-    val openTo     = "SDE internships & full-time roles"
+    val openTo     = "SDE internships, full-time roles & other opportunities"
     val reachMe    = "hvsr29march2004@gmail.com"
 }
 ```
