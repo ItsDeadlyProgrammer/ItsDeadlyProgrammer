@@ -47,11 +47,11 @@ object Harshvardhan {
 ### Recent Contributions
 
 <!-- contributions:start -->
+- [**MetrolistGroup/Metrolist#5677**](https://github.com/MetrolistGroup/Metrolist/pull/5677) &nbsp;`open`&nbsp; — fix(sleep-timer): drop the trailing period from the fade-out message
 - [**MetrolistGroup/Metrolist#5526**](https://github.com/MetrolistGroup/Metrolist/pull/5526) &nbsp;`merged`&nbsp; — fix(player): show artist names for songs with several artists
 - [**MetrolistGroup/Metrolist#5525**](https://github.com/MetrolistGroup/Metrolist/pull/5525) &nbsp;`merged`&nbsp; — fix(search): center the empty state text
 - [**datafaker-net/datafaker#1940**](https://github.com/datafaker-net/datafaker/pull/1940) &nbsp;`merged`&nbsp; — Escape the closing quote in SQL identifiers, table and schema names
 - [**appsmithorg/appsmith#42472**](https://github.com/appsmithorg/appsmith/pull/42472) &nbsp;`merged`&nbsp; — fix: add http scheme to REST API URLs whose host starts with "http"
-- [**JSQLParser/JSqlParser#2924**](https://github.com/JSQLParser/JSqlParser/pull/2924) &nbsp;`merged`&nbsp; — feat: parse SQLite INSERT OR \<algorithm\> with the INSERT clauses
 <!-- contributions:end -->
 
 [All merged pull requests →](https://github.com/search?q=author%3AItsDeadlyProgrammer+-user%3AItsDeadlyProgrammer+is%3Apr+is%3Amerged&type=pullrequests)
