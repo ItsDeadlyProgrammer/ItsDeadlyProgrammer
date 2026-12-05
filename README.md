@@ -47,7 +47,7 @@ object Harshvardhan {
 ### Recent Contributions
 
 <!-- contributions:start -->
-- [**MetrolistGroup/Metrolist#5677**](https://github.com/MetrolistGroup/Metrolist/pull/5677) &nbsp;`open`&nbsp; — fix(sleep-timer): drop the trailing period from the fade-out message
+- [**MetrolistGroup/Metrolist#5677**](https://github.com/MetrolistGroup/Metrolist/pull/5677) &nbsp;`merged`&nbsp; — fix(sleep-timer): drop the trailing period from the fade-out message
 - [**MetrolistGroup/Metrolist#5526**](https://github.com/MetrolistGroup/Metrolist/pull/5526) &nbsp;`merged`&nbsp; — fix(player): show artist names for songs with several artists
 - [**MetrolistGroup/Metrolist#5525**](https://github.com/MetrolistGroup/Metrolist/pull/5525) &nbsp;`merged`&nbsp; — fix(search): center the empty state text
 - [**datafaker-net/datafaker#1940**](https://github.com/datafaker-net/datafaker/pull/1940) &nbsp;`merged`&nbsp; — Escape the closing quote in SQL identifiers, table and schema names
