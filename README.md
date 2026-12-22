@@ -47,11 +47,11 @@ object Harshvardhan {
 ### Recent Contributions
 
 <!-- contributions:start -->
-- [**MetrolistGroup/Metrolist#5677**](https://github.com/MetrolistGroup/Metrolist/pull/5677) &nbsp;`merged`&nbsp; — fix(sleep-timer): drop the trailing period from the fade-out message
-- [**MetrolistGroup/Metrolist#5526**](https://github.com/MetrolistGroup/Metrolist/pull/5526) &nbsp;`merged`&nbsp; — fix(player): show artist names for songs with several artists
-- [**MetrolistGroup/Metrolist#5525**](https://github.com/MetrolistGroup/Metrolist/pull/5525) &nbsp;`merged`&nbsp; — fix(search): center the empty state text
-- [**datafaker-net/datafaker#1940**](https://github.com/datafaker-net/datafaker/pull/1940) &nbsp;`merged`&nbsp; — Escape the closing quote in SQL identifiers, table and schema names
-- [**appsmithorg/appsmith#42472**](https://github.com/appsmithorg/appsmith/pull/42472) &nbsp;`merged`&nbsp; — fix: add http scheme to REST API URLs whose host starts with "http"
+- [**PebbleTemplates/pebble#881**](https://github.com/PebbleTemplates/pebble/pull/881) &nbsp;`merged`&nbsp; — fix: treat an empty array as empty in the empty test
+- [**oshi/oshi#4039**](https://github.com/oshi/oshi/pull/4039) &nbsp;`merged`&nbsp; — Round instead of truncating in parseHertz and parseMultipliedToLongs
+- [**datafaker-net/datafaker#2098**](https://github.com/datafaker-net/datafaker/pull/2098) &nbsp;`merged`&nbsp; — Write composite fields in YamlTransformer
+- [**testng-team/testng#3914**](https://github.com/testng-team/testng/pull/3914) &nbsp;`open`&nbsp; — fix(reporters): skip a reporter property that has no setter
+- [**http4k/http4k#1659**](https://github.com/http4k/http4k/pull/1659) &nbsp;`merged`&nbsp; — Parse URIs with an IPv6 host
 <!-- contributions:end -->
 
 [All merged pull requests →](https://github.com/search?q=author%3AItsDeadlyProgrammer+-user%3AItsDeadlyProgrammer+is%3Apr+is%3Amerged&type=pullrequests)
