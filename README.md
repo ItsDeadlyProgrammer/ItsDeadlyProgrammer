@@ -47,11 +47,11 @@ object Harshvardhan {
 ### Recent Contributions
 
 <!-- contributions:start -->
-- [**PebbleTemplates/pebble#881**](https://github.com/PebbleTemplates/pebble/pull/881) &nbsp;`merged`&nbsp; — fix: treat an empty array as empty in the empty test
-- [**oshi/oshi#4039**](https://github.com/oshi/oshi/pull/4039) &nbsp;`merged`&nbsp; — Round instead of truncating in parseHertz and parseMultipliedToLongs
-- [**datafaker-net/datafaker#2098**](https://github.com/datafaker-net/datafaker/pull/2098) &nbsp;`merged`&nbsp; — Write composite fields in YamlTransformer
-- [**testng-team/testng#3914**](https://github.com/testng-team/testng/pull/3914) &nbsp;`open`&nbsp; — fix(reporters): skip a reporter property that has no setter
-- [**http4k/http4k#1659**](https://github.com/http4k/http4k/pull/1659) &nbsp;`merged`&nbsp; — Parse URIs with an IPv6 host
+- [**kotest/kotest#6399**](https://github.com/kotest/kotest/pull/6399) &nbsp;`merged`&nbsp; — Compare directory names in File.shouldHaveSameStructureAs
+- [**pf4j/pf4j#718**](https://github.com/pf4j/pf4j/pull/718) &nbsp;`merged`&nbsp; — Delete the symlinks of a folder in FileUtils.delete
+- [**darnitdevorg/darnit#1309**](https://github.com/darnitdevorg/darnit/pull/1309) &nbsp;`open`&nbsp; — fix(threat-model): apply anchored .gitignore entries only at the root
+- [**datafaker-net/datafaker#2114**](https://github.com/datafaker-net/datafaker/pull/2114) &nbsp;`open`&nbsp; — Add Field.asSchema() so transformers don't check for CompositeField
+- [**JSQLParser/JSqlParser#3018**](https://github.com/JSQLParser/JSqlParser/pull/3018) &nbsp;`merged`&nbsp; — fix: keep the options after the view name in REFRESH MATERIALIZED VIEW
 <!-- contributions:end -->
 
 [All merged pull requests →](https://github.com/search?q=author%3AItsDeadlyProgrammer+-user%3AItsDeadlyProgrammer+is%3Apr+is%3Amerged&type=pullrequests)
