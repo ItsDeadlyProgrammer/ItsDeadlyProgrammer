@@ -47,11 +47,11 @@ object Harshvardhan {
 ### Recent Contributions
 
 <!-- contributions:start -->
-- [**kotest/kotest#6399**](https://github.com/kotest/kotest/pull/6399) &nbsp;`merged`&nbsp; — Compare directory names in File.shouldHaveSameStructureAs
-- [**pf4j/pf4j#718**](https://github.com/pf4j/pf4j/pull/718) &nbsp;`merged`&nbsp; — Delete the symlinks of a folder in FileUtils.delete
-- [**darnitdevorg/darnit#1309**](https://github.com/darnitdevorg/darnit/pull/1309) &nbsp;`open`&nbsp; — fix(threat-model): apply anchored .gitignore entries only at the root
-- [**datafaker-net/datafaker#2114**](https://github.com/datafaker-net/datafaker/pull/2114) &nbsp;`open`&nbsp; — Add Field.asSchema() so transformers don't check for CompositeField
-- [**JSQLParser/JSqlParser#3018**](https://github.com/JSQLParser/JSqlParser/pull/3018) &nbsp;`merged`&nbsp; — fix: keep the options after the view name in REFRESH MATERIALIZED VIEW
+- [**darnitdevorg/darnit#1353**](https://github.com/darnitdevorg/darnit/pull/1353) &nbsp;`open`&nbsp; — fix(amber): read every composite action when looking for a hermeticity signal
+- [**darnitdevorg/darnit#1351**](https://github.com/darnitdevorg/darnit/pull/1351) &nbsp;`open`&nbsp; — fix(amber): recognize Poetry and dependency-group declarations in pyproject.t…
+- [**darnitdevorg/darnit#1349**](https://github.com/darnitdevorg/darnit/pull/1349) &nbsp;`open`&nbsp; — fix(amber): read Dockerfile instructions across continuations and heredocs
+- [**darnitdevorg/darnit#1326**](https://github.com/darnitdevorg/darnit/pull/1326) &nbsp;`merged`&nbsp; — fix(amber): classify each command of a chained line in RE-02.01
+- [**darnitdevorg/darnit#1325**](https://github.com/darnitdevorg/darnit/pull/1325) &nbsp;`merged`&nbsp; — fix(amber): keep the requirement after a comment that ends with a backslash
 <!-- contributions:end -->
 
 [All merged pull requests →](https://github.com/search?q=author%3AItsDeadlyProgrammer+-user%3AItsDeadlyProgrammer+is%3Apr+is%3Amerged&type=pullrequests)
