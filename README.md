@@ -47,9 +47,9 @@ object Harshvardhan {
 ### Recent Contributions
 
 <!-- contributions:start -->
-- [**darnitdevorg/darnit#1353**](https://github.com/darnitdevorg/darnit/pull/1353) &nbsp;`open`&nbsp; — fix(amber): read every composite action when looking for a hermeticity signal
-- [**darnitdevorg/darnit#1351**](https://github.com/darnitdevorg/darnit/pull/1351) &nbsp;`open`&nbsp; — fix(amber): recognize Poetry and dependency-group declarations in pyproject.t…
-- [**darnitdevorg/darnit#1349**](https://github.com/darnitdevorg/darnit/pull/1349) &nbsp;`open`&nbsp; — fix(amber): read Dockerfile instructions across continuations and heredocs
+- [**darnitdevorg/darnit#1349**](https://github.com/darnitdevorg/darnit/pull/1349) &nbsp;`merged`&nbsp; — fix(amber): read Dockerfile instructions across continuations and heredocs
+- [**darnitdevorg/darnit#1351**](https://github.com/darnitdevorg/darnit/pull/1351) &nbsp;`merged`&nbsp; — fix(amber): recognize Poetry and dependency-group declarations in pyproject.t…
+- [**darnitdevorg/darnit#1353**](https://github.com/darnitdevorg/darnit/pull/1353) &nbsp;`merged`&nbsp; — fix(amber): read every composite action when looking for a hermeticity signal
 - [**darnitdevorg/darnit#1326**](https://github.com/darnitdevorg/darnit/pull/1326) &nbsp;`merged`&nbsp; — fix(amber): classify each command of a chained line in RE-02.01
 - [**darnitdevorg/darnit#1325**](https://github.com/darnitdevorg/darnit/pull/1325) &nbsp;`merged`&nbsp; — fix(amber): keep the requirement after a comment that ends with a backslash
 <!-- contributions:end -->

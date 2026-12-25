@@ -8,23 +8,23 @@
 <text x="40.0" y="87" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700">65</text>
 <text x="40.0" y="108" fill="#59636e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.1">EXTERNAL PRS</text>
 <path d="M227 58V110" stroke="#b6d4fb"/>
-<text x="243.0" y="87" fill="#0969da" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700">47</text>
+<text x="243.0" y="87" fill="#0969da" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700">50</text>
 <text x="243.0" y="108" fill="#59636e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.1">MERGED</text>
 <path d="M430 58V110" stroke="#b6d4fb"/>
-<text x="446.0" y="87" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700">16</text>
+<text x="446.0" y="87" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700">13</text>
 <text x="446.0" y="108" fill="#59636e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.1">OPEN</text>
 <path d="M633 58V110" stroke="#b6d4fb"/>
 <text x="649.0" y="87" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700">19</text>
 <text x="649.0" y="108" fill="#59636e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.1">REPOS MERGED INTO</text>
-<rect x="36.0" y="136" width="671.4" height="8" rx="3" fill="#0969da"/>
+<rect x="36.0" y="136" width="653.3" height="8" rx="3" fill="#0969da"/>
 <circle cx="40.0" cy="161" r="3.5" fill="#0969da"/>
-<text x="49.0" y="165" fill="#59636e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" >Java 86%</text>
-<rect x="710.4" y="136" width="92.7" height="8" rx="3" fill="#8250df"/>
+<text x="49.0" y="165" fill="#59636e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" >Java 84%</text>
+<rect x="692.3" y="136" width="90.2" height="8" rx="3" fill="#8250df"/>
 <circle cx="123.6" cy="161" r="3.5" fill="#8250df"/>
 <text x="132.6" y="165" fill="#59636e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" >Kotlin 12%</text>
-<rect x="806.1" y="136" width="17.9" height="8" rx="3" fill="#1a7f37"/>
+<rect x="785.5" y="136" width="38.5" height="8" rx="3" fill="#1a7f37"/>
 <circle cx="220.6" cy="161" r="3.5" fill="#1a7f37"/>
-<text x="229.6" y="165" fill="#59636e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" >Python 2%</text>
+<text x="229.6" y="165" fill="#59636e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" >Python 5%</text>
 <text x="824.0" y="165" fill="#59636e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" text-anchor="end">lines added in merged PRs</text>
 <rect x="36.0" y="180" width="71.6" height="24" rx="6" fill="#ffffff" stroke="#b6d4fb"/>
 <text x="45.0" y="195.5" fill="#1f2328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" >appsmith</text>
