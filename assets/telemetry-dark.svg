@@ -5,24 +5,24 @@
 <text x="48.0" y="32" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.4">OPEN SOURCE TELEMETRY</text>
 <text x="824.0" y="32" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" text-anchor="end" letter-spacing="0.8">AUTO-SYNCED · GITHUB</text>
 <path d="M24 44H836M24 122H836" stroke="#264a7a"/>
-<text x="40.0" y="87" fill="#f0f3f6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700">65</text>
+<text x="40.0" y="87" fill="#f0f3f6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700">67</text>
 <text x="40.0" y="108" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.1">EXTERNAL PRS</text>
 <path d="M227 58V110" stroke="#264a7a"/>
-<text x="243.0" y="87" fill="#58a6ff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700">50</text>
+<text x="243.0" y="87" fill="#58a6ff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700">51</text>
 <text x="243.0" y="108" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.1">MERGED</text>
 <path d="M430 58V110" stroke="#264a7a"/>
-<text x="446.0" y="87" fill="#f0f3f6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700">13</text>
+<text x="446.0" y="87" fill="#f0f3f6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700">14</text>
 <text x="446.0" y="108" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.1">OPEN</text>
 <path d="M633 58V110" stroke="#264a7a"/>
 <text x="649.0" y="87" fill="#f0f3f6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700">19</text>
 <text x="649.0" y="108" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.1">REPOS MERGED INTO</text>
-<rect x="36.0" y="136" width="653.3" height="8" rx="3" fill="#58a6ff"/>
+<rect x="36.0" y="136" width="657.6" height="8" rx="3" fill="#58a6ff"/>
 <circle cx="40.0" cy="161" r="3.5" fill="#58a6ff"/>
 <text x="49.0" y="165" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" >Java 84%</text>
-<rect x="692.3" y="136" width="90.2" height="8" rx="3" fill="#a371f7"/>
+<rect x="696.6" y="136" width="87.1" height="8" rx="3" fill="#a371f7"/>
 <circle cx="123.6" cy="161" r="3.5" fill="#a371f7"/>
-<text x="132.6" y="165" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" >Kotlin 12%</text>
-<rect x="785.5" y="136" width="38.5" height="8" rx="3" fill="#3fb950"/>
+<text x="132.6" y="165" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" >Kotlin 11%</text>
+<rect x="786.8" y="136" width="37.2" height="8" rx="3" fill="#3fb950"/>
 <circle cx="220.6" cy="161" r="3.5" fill="#3fb950"/>
 <text x="229.6" y="165" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" >Python 5%</text>
 <text x="824.0" y="165" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" text-anchor="end">lines added in merged PRs</text>
