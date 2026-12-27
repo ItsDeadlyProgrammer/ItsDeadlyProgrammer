@@ -47,8 +47,8 @@ object Harshvardhan {
 ### Recent Contributions
 
 <!-- contributions:start -->
+- [**darnitdevorg/darnit#1436**](https://github.com/darnitdevorg/darnit/pull/1436) &nbsp;`merged`&nbsp; — fix(amber): find README docker run commands split over several lines
 - [**darnitdevorg/darnit#1438**](https://github.com/darnitdevorg/darnit/pull/1438) &nbsp;`open`&nbsp; — fix(threat-model): read declared dependencies from pyproject.toml
-- [**darnitdevorg/darnit#1436**](https://github.com/darnitdevorg/darnit/pull/1436) &nbsp;`open`&nbsp; — fix(amber): find README docker run commands split over several lines
 - [**datafaker-net/datafaker#2114**](https://github.com/datafaker-net/datafaker/pull/2114) &nbsp;`merged`&nbsp; — Add Field.asSchema() so transformers don't check for CompositeField
 - [**darnitdevorg/darnit#1349**](https://github.com/darnitdevorg/darnit/pull/1349) &nbsp;`merged`&nbsp; — fix(amber): read Dockerfile instructions across continuations and heredocs
 - [**darnitdevorg/darnit#1351**](https://github.com/darnitdevorg/darnit/pull/1351) &nbsp;`merged`&nbsp; — fix(amber): recognize Poetry and dependency-group declarations in pyproject.t…
